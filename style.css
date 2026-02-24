@@ -224,7 +224,7 @@ nav {
 
 .section-top {
   text-align: center;
-  margin-bottom: 45px;
+  margin-bottom: 30px;
 }
 
 .section-top .label {
@@ -263,6 +263,7 @@ nav {
 .card:hover {
   transform: translateY(-8px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
 }
 
 .card img {
@@ -274,6 +275,7 @@ nav {
 
 .card:hover img {
   transform: scale(1.06);
+  
 }
 
 .dest-overlay {
@@ -365,7 +367,7 @@ nav {
 }
 
 .pkg-grid {
-  max-width: 900px;
+  max-width: 1120px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -375,7 +377,7 @@ nav {
 .pkg-card {
   border: 2px solid #e0f0ff;
   border-radius: var(--radius);
-  padding: 25px;
+  padding: 15px;
   transition:
     border-color 0.3s,
     box-shadow 0.3s,
@@ -386,14 +388,15 @@ nav {
   border-color: var(--blue);
   box-shadow: var(--shadow);
   transform: translateY(-5px);
+  cursor: pointer;
 }
 
 .pkg-card img {
   width: 100%;
-  height: 150px;
+  height: 190px;
   object-fit: cover;
   border-radius: 8px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .pkg-card h3 {
@@ -403,9 +406,9 @@ nav {
   margin-bottom: 6px;
 }
 .pkg-card p {
-  font-size: 0.85rem;
+  font-size: 15px;
   color: var(--gray);
-  margin-bottom: 14px;
+  margin-bottom: 20px;
 }
 
 .pkg-footer {
@@ -424,7 +427,7 @@ nav {
   background: var(--blue);
   color: white;
   text-decoration: none;
-  padding: 8px 18px;
+  padding: 5px 10px;
   border-radius: 6px;
   font-size: 0.85rem;
   font-weight: 600;
